@@ -1,0 +1,25 @@
+{
+	"name": "@0x57/eslint-config",
+	"version": "2.0.0",
+	"description": "Shared eslint configuration used by 0x57 projects",
+	"type": "module",
+	"exports": {
+		".": "./library.mjs"
+	},
+	"scripts": {
+		"format": "bun run prettier . --check"
+	},
+	"dependencies": {
+		"eslint-config-prettier": "10.1.8",
+		"eslint-config-turbo": "2.7.2",
+		"eslint-config-xo-typescript": "9.0.0",
+		"eslint-formatter-pretty": "7.0.0",
+		"typescript-eslint": "8.51.0"
+	},
+	"devDependencies": {
+		"@0x57/prettier-config": "2.0.0"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
